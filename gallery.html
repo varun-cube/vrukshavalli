@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Plant Gallery | Vrukshvalli Plants & Mall | Indoor & Outdoor Plants</title>
+    <meta name="description" content="Explore our stunning plant gallery showcasing indoor plants, outdoor landscaping, vertical gardens, and botanical designs. Get inspired by our plant installations."/>
+    <meta name="keywords" content="plant gallery, indoor plants, outdoor landscaping, vertical gardens, plant portfolio, botanical design"/>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+
+    <!-- Tailwind Config -->
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#061b0e",
+                        "secondary": "#526352",
+                        "surface": "#faf9f8",
+                        "on-primary": "#ffffff",
+                        "on-surface": "#1a1c1c",
+                        "on-surface-variant": "#434843",
+                        "primary-container": "#1b3022",
+                        "primary-fixed": "#d0e9d4",
+                        "primary-fixed-dim": "#b4cdb8",
+                        "surface-container-low": "#f4f3f2",
+                        "surface-container": "#eeeeed",
+                        "outline-variant": "#c3c8c1",
+                        "secondary-container": "#d5e8d2",
+                    },
+                    fontFamily: {
+                        headline: ["Noto Serif"],
+                        body: ["Manrope"],
+                    }
+                },
+            },
+        }
+    </script>
+
+    <link rel="stylesheet" href="styles.css"/>
+
+    <style>
+        body { min-height: 100vh; }
+        .gallery-filter { transition: all 0.3s ease; }
+        .gallery-filter.active { background-color: #061b0e; color: white; }
+        .gallery-item { animation: fadeIn 0.6s ease; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body">
+
+<!-- Header -->
+<header class="fixed top-0 w-full z-50 bg-[#faf9f8]/70 backdrop-blur-xl transition-all duration-300 shadow">
+    <div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+        <div class="flex items-center gap-3">
+            <a href="index.html" class="flex items-center gap-3 hover:opacity-80 transition">
+                <span class="material-symbols-outlined text-primary text-3xl">park</span>
+                <h1 class="font-serif text-2xl tracking-tight text-primary">Vrukshvalli</h1>
+            </a>
+        </div>
+        <nav class="hidden md:flex items-center gap-8">
+            <a class="text-primary/70 hover:text-primary transition-colors font-medium" href="index.html#services">Services</a>
+            <a class="text-primary font-medium" href="gallery.html">Gallery</a>
+            <a class="text-primary/70 hover:text-primary transition-colors font-medium" href="sustainability.html">Sustainability</a>
+            <a class="text-primary/70 hover:text-primary transition-colors font-medium" href="location.html">Visit Us</a>
+            <button class="bg-primary text-on-primary px-6 py-2.5 rounded-lg font-bold hover:shadow-lg transition">Book Now</button>
+        </nav>
+        <button class="md:hidden material-symbols-outlined text-primary text-3xl" data-icon="menu">menu</button>
+    </div>
+</header>
+
+<main class="pt-32 pb-24">
+    <!-- Hero Section -->
+    <section class="px-8 max-w-7xl mx-auto mb-20">
+        <div class="text-center max-w-3xl mx-auto">
+            <span class="font-label text-sm uppercase tracking-widest text-primary/60 font-bold">Our Work Showcase</span>
+            <h1 class="font-headline text-5xl md:text-6xl text-primary mt-4 mb-6">Plant Gallery</h1>
+            <p class="text-on-surface-variant text-lg md:text-xl leading-relaxed">
+                Explore our stunning collection of indoor plants, outdoor landscaping, vertical gardens, and botanical installations.
+                Get inspired by real transformations we've created for offices, clinics, homes, and commercial spaces.
+            </p>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="px-8 max-w-7xl mx-auto mb-16">
+        <div class="flex flex-wrap justify-center gap-4">
+            <button class="gallery-filter active px-6 py-3 rounded-full font-bold transition-all border-2 border-primary" data-filter="all">
+                All Plants
+            </button>
+            <button class="gallery-filter px-6 py-3 rounded-full font-bold transition-all border-2 border-primary text-primary" data-filter="indoor">
+                <span class="material-symbols-outlined text-lg align-text-bottom">home</span> Indoor Plants
+            </button>
+            <button class="gallery-filter px-6 py-3 rounded-full font-bold transition-all border-2 border-primary text-primary" data-filter="outdoor">
+                <span class="material-symbols-outlined text-lg align-text-bottom">nature</span> Outdoor Landscaping
+            </button>
+            <button class="gallery-filter px-6 py-3 rounded-full font-bold transition-all border-2 border-primary text-primary" data-filter="vertical">
+                <span class="material-symbols-outlined text-lg align-text-bottom">architecture</span> Vertical Gardens
+            </button>
+            <button class="gallery-filter px-6 py-3 rounded-full font-bold transition-all border-2 border-primary text-primary" data-filter="commercial">
+                <span class="material-symbols-outlined text-lg align-text-bottom">business_center</span> Commercial
+            </button>
+            <button class="gallery-filter px-6 py-3 rounded-full font-bold transition-all border-2 border-primary text-primary" data-filter="residential">
+                <span class="material-symbols-outlined text-lg align-text-bottom">apartment</span> Residential
+            </button>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="px-8 max-w-7xl mx-auto" id="gallery-grid">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Item 1: Snake Plant in Office -->
+            <div class="gallery-item rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow group cursor-pointer" data-category="indoor,commercial">
+                <div class="relative h-80 overflow-hidden bg-gray-200">
+                    <img alt="Snake Plant Installation in Modern Office - Professional indoor plant setup" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://images.unsplash.com/photo-1543522869-81a08f8d2f84?w=600&h=700&fit=crop"/>
+                    <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-start p-6">
+                        <div>
+                            <p class="text-white font-bold text-lg">Snake Plant Collection</p>
+                            <p class="text-white/80 text-sm">Office Setup • Indoor</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 2: Pothos Trailing Plant -->
+            <div class="gallery-item rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow group cursor-pointer" data-category="indoor,commercial">
+                <div class="relative h-80 overflow-hidden bg-gray-200">
+                    <img alt="Pothos Climbing Plant - Cascading green vine for office walls" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://images.unsplash.com/photo-1485579149c0-123dd979885f?w=600&h=700&fit=crop"/>
+                    <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-start p-6">
+                        <div>
+                            <p class="text-white font-bold text-lg">Pothos (Devil's Ivy)</p>
+                            <p class="text-white/80 text-sm">Trailing Vine • Indoor</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 3: Peace Lily -->
+            <div class="gallery-item rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow group cursor-pointer" data-category="indoor">
+                <div class="relative h-80 overflow-hidden bg-gray-200">
+                    <img alt="Peace Lily with White Flowers - Elegant flowering indoor plant" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://images.unsplash.com/photo-1529259894134-891986da79c9?w=600&h=700&fit=crop"/>
+                    <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-start p-6">
+                        <div>
+                            <p class="text-white font-bold text-lg">Peace Lily</p>
+                            <p class="text-white/80 text-sm">Flowering Plant • Indoor</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 4: Monstera Deliciosa -->
+            <div class="gallery-item rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow group cursor-pointer" data-category="indoor,residential">
+                <div class="relative h-80 overflow-hidden bg-gray-200">
+                    <img alt="Monstera Deliciosa - Large statement plant with split leaves" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://images.unsplash.com/photo-1633379185297-3e003f2fe7ad?w=600&h=700&fit=crop"/>
+                    <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-start p-6">
+                        <div>
+                            <p class="text-white font-bold text-lg">Monstera Deliciosa</p>
+                            <p class="text-white/80 text-sm">Statement Plant • Indoor</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 5: Vertical Green Wall -->
+            <div class="gallery-item rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow group cursor-pointer" data-category="vertical,commercial">
+                <div class="relative h-80 overflow-hidden bg-gray-200">
+                    <img alt="Modern Vertical Green Wall - Stunning indoor living wall installation" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://images.unsplash.com/photo-1447489864156-c67fb192a48f?w=600&h=700&fit=crop"/>
+                    <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-start p-6">
+                        <div>
+                            <p class="text-white font-bold text-lg">Vertical Green Wall</p>
+                            <p class="text-white/80 text-sm">Living Wall • Corporate Office</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 6: Outdoor Garden -->
+            <div class="gallery-item rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow group cursor-pointer" data-category="outdoor,residential">
+                <div class="relative h-80 overflow-hidden bg-gray-200">
+                    <img alt="Beautiful Outdoor Garden Landscaping - Residential backyard transformation" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=600&h=700&fit=crop"/>
+                    <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-start p-6">
+                        <div>
+                            <p class="text-white font-bold text-lg">Outdoor Landscaping</p>
+                            <p class="text-white/80 text-sm">Garden Design • Residential</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 7: Office Indoor Plants -->
+            <div class="gallery-item rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow group cursor-pointer" data-category="indoor,commercial">
+                <div class="relative h-80 overflow-hidden bg-gray-200">
+                    <img alt="Professional Office Plant Setup - Multiple plants for workspace decoration" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=700&fit=crop"/>
+                    <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-start p-6">
+                        <div>
+                            <p class="text-white font-bold text-lg">Office Plant Setup</p>
+                            <p class="text-white/80 text-sm">Commercial Workspace</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 8: Home Garden -->
+            <div class="gallery-item rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow group cursor-pointer" data-category="outdoor,residential">
+                <div class="relative h-80 overflow-hidden bg-gray-200">
+                    <img alt="Residential Home Garden - Beautiful landscape design with tropical plants" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://images.unsplash.com/photo-1584654894007-11f3e392ca13?w=600&h=700&fit=crop"/>
+                    <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-start p-6">
+                        <div>
+                            <p class="text-white font-bold text-lg">Home Garden Design</p>
+                            <p class="text-white/80 text-sm">Residential Landscape</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 9: Clinic Plant Display -->
+            <div class="gallery-item rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow group cursor-pointer" data-category="indoor,commercial">
+                <div class="relative h-80 overflow-hidden bg-gray-200">
+                    <img alt="Clinic Reception Plant Display - Healing plants for healthcare spaces" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://images.unsplash.com/photo-1556075798-4825dfaaf498?w=600&h=700&fit=crop"/>
+                    <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-start p-6">
+                        <div>
+                            <p class="text-white font-bold text-lg">Clinic Plant Setup</p>
+                            <p class="text-white/80 text-sm">Healthcare Space • Indoor</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 10: Modern Interior Plants -->
+            <div class="gallery-item rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow group cursor-pointer" data-category="indoor,residential">
+                <div class="relative h-80 overflow-hidden bg-gray-200">
+                    <img alt="Modern Interior Design with Plants - Contemporary home styling" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://images.unsplash.com/photo-1628623814050-3340131fb822?w=600&h=700&fit=crop"/>
+                    <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-start p-6">
+                        <div>
+                            <p class="text-white font-bold text-lg">Modern Interior Plants</p>
+                            <p class="text-white/80 text-sm">Home Design • Indoor</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 11: Plant Collection -->
+            <div class="gallery-item rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow group cursor-pointer" data-category="indoor,commercial">
+                <div class="relative h-80 overflow-hidden bg-gray-200">
+                    <img alt="Potted Plants Collection - Multiple plants for office decoration" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&h=700&fit=crop"/>
+                    <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-start p-6">
+                        <div>
+                            <p class="text-white font-bold text-lg">Plant Collection</p>
+                            <p class="text-white/80 text-sm">Office Decoration • Indoor</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 12: Green Foliage -->
+            <div class="gallery-item rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-shadow group cursor-pointer" data-category="indoor,outdoor">
+                <div class="relative h-80 overflow-hidden bg-gray-200">
+                    <img alt="Fresh Green Foliage - Natural air purifying plants display" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600&h=700&fit=crop"/>
+                    <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-start p-6">
+                        <div>
+                            <p class="text-white font-bold text-lg">Green Foliage Display</p>
+                            <p class="text-white/80 text-sm">Air Purifying Plants</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- No Results Message -->
+        <div id="no-results" class="hidden text-center py-20">
+            <span class="material-symbols-outlined text-6xl text-primary/30 block mb-4">filter_alt_off</span>
+            <p class="text-on-surface-variant text-xl">No plants found in this category</p>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="mt-24 px-8">
+        <div class="max-w-5xl mx-auto bg-primary-container rounded-[3rem] p-12 md:p-20 text-center relative overflow-hidden">
+            <div class="absolute top-0 right-0 p-12 opacity-10">
+                <span class="material-symbols-outlined text-[12rem]">potted_plant</span>
+            </div>
+            <h3 class="font-headline text-4xl md:text-5xl text-on-primary mb-8 relative z-10">Ready to Transform Your Space?</h3>
+            <p class="text-on-primary-container text-xl mb-12 max-w-2xl mx-auto relative z-10">
+                Let our experts create a custom plant solution for your office, clinic, or home. Schedule a free consultation today.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-6 justify-center relative z-10">
+                <a href="index.html#contact-form" class="bg-primary text-on-primary px-10 py-5 rounded-2xl font-bold hover:scale-105 transition-transform inline-block text-center">Schedule Free Visit</a>
+                <a href="index.html#contact-form" class="bg-surface-container-lowest text-primary px-10 py-5 rounded-2xl font-bold hover:scale-105 transition-transform inline-block text-center flex items-center justify-center gap-2">
+                    <span class="material-symbols-outlined">chat</span> WhatsApp Now
+                </a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-surface-container-low py-16 mt-24">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 max-w-7xl mx-auto">
+        <div class="space-y-6">
+            <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary">park</span>
+                <h4 class="font-serif text-xl text-primary">Vrukshvalli</h4>
+            </div>
+            <p class="text-sm text-primary/70 leading-relaxed">Pioneering biophilic design in Pune since 2018. Creating sanctuaries in every workspace.</p>
+        </div>
+        <div>
+            <h5 class="font-bold text-primary mb-6 uppercase text-sm">Quick Links</h5>
+            <ul class="space-y-3 text-sm text-primary/60">
+                <li><a href="index.html" class="hover:text-primary transition">Home</a></li>
+                <li><a href="gallery.html" class="hover:text-primary transition">Gallery</a></li>
+                <li><a href="sustainability.html" class="hover:text-primary transition">Sustainability</a></li>
+                <li><a href="location.html" class="hover:text-primary transition">Visit Us</a></li>
+            </ul>
+        </div>
+        <div>
+            <h5 class="font-bold text-primary mb-6 uppercase text-sm">Contact</h5>
+            <ul class="space-y-3 text-sm text-primary/60">
+                <li><a href="tel:+919156649867" class="hover:text-primary transition">+91 91566 49867</a></li>
+                <li><a href="mailto:contact@vrukshvalli.com" class="hover:text-primary transition">contact@vrukshvalli.com</a></li>
+                <li>Sector 7, HSR Layout</li>
+                <li>Pune - 411045</li>
+            </ul>
+        </div>
+        <div>
+            <h5 class="font-bold text-primary mb-6 uppercase text-sm">Follow Us</h5>
+            <ul class="space-y-3 text-sm text-primary/60">
+                <li><a href="https://linkedin.com" target="_blank" class="hover:text-primary transition">LinkedIn</a></li>
+                <li><a href="https://instagram.com" target="_blank" class="hover:text-primary transition">Instagram</a></li>
+                <li><a href="https://facebook.com" target="_blank" class="hover:text-primary transition">Facebook</a></li>
+                <li><a href="https://wa.me/919156649867" target="_blank" class="hover:text-primary transition">WhatsApp</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-12 mt-12 pt-8 border-t border-outline-variant/20 text-center">
+        <p class="text-xs text-primary/50">© 2024 Vrukshvalli Plants & Mall. All rights reserved.</p>
+    </div>
+</footer>
+
+<!-- Gallery Filter Script -->
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const filters = document.querySelectorAll('.gallery-filter');
+        const gallery = document.getElementById('gallery-grid');
+        const items = document.querySelectorAll('.gallery-item');
+        const noResults = document.getElementById('no-results');
+
+        filters.forEach(filter => {
+            filter.addEventListener('click', function() {
+                const selectedFilter = this.getAttribute('data-filter');
+
+                // Update active state
+                filters.forEach(f => f.classList.remove('active', 'bg-primary', 'text-on-primary'));
+                filters.forEach(f => f.classList.add('text-primary'));
+                this.classList.add('active', 'bg-primary', 'text-on-primary');
+                this.classList.remove('text-primary');
+
+                // Filter items
+                let visibleCount = 0;
+                items.forEach(item => {
+                    const categories = item.getAttribute('data-category').split(',');
+                    if (selectedFilter === 'all' || categories.includes(selectedFilter)) {
+                        item.style.display = 'block';
+                        item.style.animation = 'fadeIn 0.6s ease';
+                        visibleCount++;
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+
+                // Show/hide no results message
+                noResults.classList.toggle('hidden', visibleCount > 0);
+            });
+        });
+
+        // Navigation buttons
+        document.querySelectorAll('button').forEach(btn => {
+            if (btn.textContent.includes('Book') || btn.textContent.includes('Schedule')) {
+                btn.addEventListener('click', () => {
+                    window.location.href = 'index.html#contact-form';
+                });
+            }
+            if (btn.textContent.includes('WhatsApp')) {
+                btn.addEventListener('click', () => {
+                    window.open('https://wa.me/919156649867?text=Hi Vrukshvalli, I am interested in your botanical solutions', '_blank');
+                });
+            }
+        });
+    });
+</script>
+
+</body>
+</html>

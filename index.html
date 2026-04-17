@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Vrukshvalli Plants &amp; Mall | Premium Botanical Solutions</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+
+    <!-- Tailwind Config -->
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed": "#101f12",
+                        "error": "#ba1a1a",
+                        "surface": "#faf9f8",
+                        "on-tertiary": "#ffffff",
+                        "tertiary": "#1f1509",
+                        "outline": "#737973",
+                        "on-secondary": "#ffffff",
+                        "background": "#faf9f8",
+                        "on-tertiary-fixed-variant": "#524436",
+                        "on-primary-fixed-variant": "#364c3c",
+                        "inverse-surface": "#2f3130",
+                        "tertiary-fixed-dim": "#d7c3b0",
+                        "tertiary-container": "#35291c",
+                        "on-secondary-fixed-variant": "#3b4b3b",
+                        "inverse-primary": "#b4cdb8",
+                        "on-secondary-container": "#586958",
+                        "surface-bright": "#faf9f8",
+                        "outline-variant": "#c3c8c1",
+                        "primary-container": "#1b3022",
+                        "primary": "#061b0e",
+                        "on-primary": "#ffffff",
+                        "on-primary-fixed": "#0b2013",
+                        "on-surface-variant": "#434843",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#4d6453",
+                        "on-surface": "#1a1c1c",
+                        "on-primary-container": "#819986",
+                        "on-background": "#1a1c1c",
+                        "secondary-container": "#d5e8d2",
+                        "surface-container": "#eeeeed",
+                        "secondary-fixed-dim": "#b9ccb7",
+                        "error-container": "#ffdad6",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed": "#d5e8d2",
+                        "surface-container-high": "#e9e8e7",
+                        "secondary": "#526352",
+                        "surface-container-low": "#f4f3f2",
+                        "on-tertiary-fixed": "#241a0e",
+                        "surface-container-highest": "#e3e2e1",
+                        "on-tertiary-container": "#a18f7e",
+                        "surface-dim": "#dadad9",
+                        "primary-fixed-dim": "#b4cdb8",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#d0e9d4",
+                        "surface-variant": "#e3e2e1",
+                        "inverse-on-surface": "#f1f0f0",
+                        "tertiary-fixed": "#f4dfcb"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css"/>
+
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed-dim selection:text-primary">
+
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#faf9f8]/70 backdrop-blur-xl transition-all duration-300">
+    <div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+        <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-primary text-3xl" data-icon="park">park</span>
+            <h1 class="font-serif text-2xl tracking-tight text-[#061b0e]">Vrukshvalli</h1>
+        </div>
+        <nav class="hidden md:flex items-center gap-8">
+            <a class="text-[#1b3022]/70 hover:text-[#061b0e] transition-colors duration-300 font-medium" href="#services">Services</a>
+            <a class="text-[#1b3022]/70 hover:text-[#061b0e] transition-colors duration-300 font-medium" href="gallery.html">Gallery</a>
+            <a class="text-[#1b3022]/70 hover:text-[#061b0e] transition-colors duration-300 font-medium" href="sustainability.html">Sustainability</a>
+            <a class="text-[#1b3022]/70 hover:text-[#061b0e] transition-colors duration-300 font-medium" href="location.html">Visit Us</a>
+            <button class="bg-primary text-on-primary px-6 py-2.5 rounded-lg font-bold transition-transform active:scale-[0.98] hover:shadow-lg">Book Now</button>
+        </nav>
+        <button class="md:hidden material-symbols-outlined text-primary text-3xl" data-icon="menu">menu</button>
+    </div>
+</header>
+
+<main class="pt-20">
+    <!-- HERO SECTION -->
+    <section class="relative min-h-[795px] flex items-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img alt="Premium Greenery Space" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKckAxX0iT1QIuQfN3LPzgp3J-owkUn4E0fw9-wgheySARhrEG69BfChafORTb9CNdyuxMrF8TGHkfmMe2Xx7RmX88F77_1PTloh0DlbDg7cDsphfxZGBMzNObUJ-oEZRqKbO4A-IALOGFulnhXgEhRMUiKLjn2vpE-iVJBelVFV53TSsQ9qX-Org431ZXzpkxS5dFms1bWxeHHwTOuXFOEwXtTF3cIs5XXsTDMw-gpZygHczKG2XdEejHptDC3TfKiaXAvK1fj6w"/>
+            <div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/60 to-transparent"></div>
+        </div>
+        <div class="relative z-10 max-w-7xl mx-auto px-8 py-20">
+            <div class="max-w-2xl">
+                <h2 class="font-headline text-5xl md:text-6xl text-primary leading-tight mb-6">
+                    Transform Your Space with Natural Green Solutions 🌿
+                </h2>
+                <p class="text-on-surface-variant text-lg md:text-xl mb-10 leading-relaxed max-w-lg">
+                    Enhance air quality, reduce stress, and create a calm, welcoming environment with expert plant solutions.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 mb-12">
+                    <button class="bg-primary text-on-primary px-8 py-4 rounded-xl font-bold hover:shadow-xl transition-all">Book Free Site Visit</button>
+                    <button class="bg-secondary-container text-on-secondary-container px-8 py-4 rounded-xl font-bold flex items-center justify-center gap-2 hover:bg-secondary-fixed transition-colors">
+                        <span class="material-symbols-outlined" data-icon="chat">chat</span>
+                        Chat on WhatsApp
+                    </button>
+                </div>
+                <div class="flex flex-wrap gap-6">
+                    <div class="flex items-center gap-2 text-primary font-semibold bg-surface-container-lowest/80 backdrop-blur px-4 py-2 rounded-full border border-outline-variant/15">
+                        <span class="material-symbols-outlined text-lg" data-icon="verified">verified</span>
+                        <span class="text-sm">Complete Setup + Maintenance</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-primary font-semibold bg-surface-container-lowest/80 backdrop-blur px-4 py-2 rounded-full border border-outline-variant/15">
+                        <span class="material-symbols-outlined text-lg" data-icon="architecture">architecture</span>
+                        <span class="text-sm">Customized for Your Space</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROBLEM/SOLUTION SECTION -->
+    <section class="py-24 bg-surface-container-low relative">
+        <div class="max-w-7xl mx-auto px-8 grid md:grid-cols-2 gap-16 items-center">
+            <div class="relative">
+                <div class="rounded-2xl overflow-hidden bg-surface-container-highest">
+                    <img alt="Sterile Environment" class="w-full h-80 object-cover opacity-60 grayscale" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8Pw5H-bVtFX0o79BvRJR00MpLHPj3GLtVvVJ_GjiSh_cAVMDTvKawmN_wdNCA4cCQFMGYVTVtDG5OdTCv1wjkTcGUKKxoXF4EBeFhu4I5euKMfVgAZg_U7gnDeTOeMfJoRzsK4lV8rFKF9z283dP4RG8nXYJhYjioHqRIxlyPgfBjhaD-FcBi4dpDxisnQO9n-d5XeWY4JbkmQdhGLg_354Uc4gVi4ndETaarAWXytt7kZVKpsuep_HJzI_VQMFTDDQZCCb5si9M"/>
+                </div>
+                <div class="absolute -bottom-10 -right-10 w-2/3 rounded-2xl overflow-hidden shadow-2xl border-4 border-surface">
+                    <img alt="Revitalized Environment" class="w-full h-64 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzR25gWbgoFapZcvePQCiLpU5iQEAWnnNmCvP50J41a27k_SPfw_aim6EcRzQR51r62ZQpjt-0koYq7GEFacm6SaEZI0lVISq6DvtXH-VTjY7UmxD8XWw92hS4_h4J12Ys0X6DaJX3Lskq0JQ_3-yYKjjCtc0yV7SyO59p3T7H5YntqUa9Tlnf6DU--VCgeAy9IGu9S8AEk2ERazEA0WO_3AUySu5agqheFaxenlt3aThMec-L0SKyVTYZ2tuqXqZdY7Fk4dcaKDg"/>
+                </div>
+            </div>
+            <div class="space-y-8">
+                <h3 class="font-headline text-4xl text-primary">Is your environment holding you back?</h3>
+                <p class="text-on-surface-variant text-lg">Stale air and sterile surroundings increase stress and fatigue. Most people want greenery but fear the maintenance. We bridge that gap with curated, self-sustaining botanical designs.</p>
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-4">
+                        <span class="material-symbols-outlined text-error mt-1" data-icon="close">close</span>
+                        <div>
+                            <p class="font-bold">The Problem</p>
+                            <p class="text-on-surface-variant text-sm">Poor air quality, high employee stress, and uninspiring aesthetic.</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <span class="material-symbols-outlined text-primary mt-1" data-icon="check_circle">check_circle</span>
+                        <div>
+                            <p class="font-bold">Our Solution</p>
+                            <p class="text-on-surface-variant text-sm">Automated maintenance, air-purifying species, and stress-reducing architectural layouts.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="py-24 bg-surface" id="services">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="font-label text-sm uppercase tracking-widest text-primary/60 font-bold">Curated Solutions</span>
+                <h3 class="font-headline text-4xl text-primary mt-4">Elevating Spaces Through Nature</h3>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Service 1 -->
+                <div class="service-card bg-surface-container-low rounded-2xl hover:shadow-lg transition-all group cursor-pointer overflow-hidden" data-service="indoor-plants">
+                    <div class="h-40 overflow-hidden bg-gray-200">
+                        <img alt="Indoor Plants for Office Air Purification" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://images.unsplash.com/photo-1576086213369-97a306d36557?w=400&h=300&fit=crop"/>
+                    </div>
+                    <div class="p-6">
+                        <span class="material-symbols-outlined text-3xl text-primary mb-3 block" data-icon="clinical_notes">clinical_notes</span>
+                        <h4 class="font-bold text-xl mb-3 text-primary">Indoor Plants</h4>
+                        <p class="text-on-surface-variant text-sm leading-relaxed mb-4">Tailored for Clinics and Offices. Low-light tolerant and high-impact air purifiers.</p>
+                        <a class="text-primary font-bold text-sm underline underline-offset-4 decoration-primary-fixed-dim" href="#service-indoor-plants">Learn More →</a>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card bg-surface-container-low rounded-2xl hover:shadow-lg transition-all group cursor-pointer overflow-hidden" data-service="outdoor-landscaping">
+                    <div class="h-40 overflow-hidden bg-gray-200">
+                        <img alt="Outdoor Garden Landscaping Design" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://images.unsplash.com/photo-1511497584788-876760111969?w=400&h=300&fit=crop"/>
+                    </div>
+                    <div class="p-6">
+                        <span class="material-symbols-outlined text-3xl text-primary mb-3 block" data-icon="holiday_village">holiday_village</span>
+                        <h4 class="font-bold text-xl mb-3 text-primary">Outdoor Landscaping</h4>
+                        <p class="text-on-surface-variant text-sm leading-relaxed mb-4">Transforming Residential Societies and corporate campuses into urban forests.</p>
+                        <a class="text-primary font-bold text-sm underline underline-offset-4 decoration-primary-fixed-dim" href="#service-outdoor-landscaping">Learn More →</a>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card bg-surface-container-low rounded-2xl hover:shadow-lg transition-all group cursor-pointer overflow-hidden" data-service="customized-setup">
+                    <div class="h-40 overflow-hidden bg-gray-200">
+                        <img alt="Custom Vertical Garden Wall Design" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=400&h=300&fit=crop"/>
+                    </div>
+                    <div class="p-6">
+                        <span class="material-symbols-outlined text-3xl text-primary mb-3 block" data-icon="design_services">design_services</span>
+                        <h4 class="font-bold text-xl mb-3 text-primary">Customized Setup</h4>
+                        <p class="text-on-surface-variant text-sm leading-relaxed mb-4">Bespoke planters and vertical gardens designed for your unique architecture.</p>
+                        <a class="text-primary font-bold text-sm underline underline-offset-4 decoration-primary-fixed-dim" href="#service-customized-setup">Learn More →</a>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card bg-surface-container-low rounded-2xl hover:shadow-lg transition-all group cursor-pointer overflow-hidden" data-service="maintenance-free">
+                    <div class="h-40 overflow-hidden bg-gray-200">
+                        <img alt="Professional Plant Maintenance Service" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?w=400&h=300&fit=crop"/>
+                    </div>
+                    <div class="p-6">
+                        <span class="material-symbols-outlined text-3xl text-primary mb-3 block" data-icon="potted_plant">potted_plant</span>
+                        <h4 class="font-bold text-xl mb-3 text-primary">Maintenance-Free</h4>
+                        <p class="text-on-surface-variant text-sm leading-relaxed mb-4">Our experts visit weekly to prune, feed, and care for every single leaf.</p>
+                        <a class="text-primary font-bold text-sm underline underline-offset-4 decoration-primary-fixed-dim" href="#service-maintenance-free">Learn More →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BENEFITS SECTION -->
+    <section class="py-24 bg-primary text-on-primary">
+        <div class="max-w-7xl mx-auto px-8 grid md:grid-cols-4 gap-12 text-center">
+            <div class="space-y-4">
+                <span class="material-symbols-outlined text-5xl text-on-primary-container" data-icon="air">air</span>
+                <h5 class="text-xl font-bold">Air Quality</h5>
+                <p class="text-on-primary-container text-sm">Natural filtration of VOCs and carbon dioxide enrichment.</p>
+            </div>
+            <div class="space-y-4">
+                <span class="material-symbols-outlined text-5xl text-on-primary-container" data-icon="psychology">psychology</span>
+                <h5 class="text-xl font-bold">Stress Reduction</h5>
+                <p class="text-on-primary-container text-sm">Biophilic design proven to lower cortisol levels by 15%.</p>
+            </div>
+            <div class="space-y-4">
+                <span class="material-symbols-outlined text-5xl text-on-primary-container" data-icon="palette">palette</span>
+                <h5 class="text-xl font-bold">Aesthetics</h5>
+                <p class="text-on-primary-container text-sm">Premium architectural appeal that defines luxury spaces.</p>
+            </div>
+            <div class="space-y-4">
+                <span class="material-symbols-outlined text-5xl text-on-primary-container" data-icon="handshake">handshake</span>
+                <h5 class="text-xl font-bold">Absolute Trust</h5>
+                <p class="text-on-primary-container text-sm">End-to-end responsibility from sapling to sanctuary.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED PLANTS SECTION -->
+    <section class="py-24 bg-primary-container">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="font-label text-sm uppercase tracking-widest text-on-primary/60 font-bold">Our Selection</span>
+                <h3 class="font-headline text-4xl text-on-primary mt-4">Premium Green Plants</h3>
+                <p class="text-on-primary-container mt-4">Handpicked varieties for optimal air purification and aesthetic appeal</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Snake Plant -->
+                <div class="rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow group">
+                    <div class="relative h-64 overflow-hidden bg-gray-200">
+                        <img alt="Snake Plant - Air Purifying Indoor Plant" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?w=400&h=500&fit=crop"/>
+                    </div>
+                    <div class="p-6 bg-white">
+                        <h4 class="font-bold text-lg text-primary mb-2">Snake Plant</h4>
+                        <p class="text-sm text-on-surface-variant mb-4">Removes VOCs, low maintenance, thrives in low light</p>
+                        <div class="flex gap-2 flex-wrap">
+                            <span class="text-xs bg-primary-fixed text-primary px-3 py-1 rounded-full">Low Light</span>
+                            <span class="text-xs bg-primary-fixed text-primary px-3 py-1 rounded-full">Durable</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pothos Plant -->
+                <div class="rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow group">
+                    <div class="relative h-64 overflow-hidden bg-gray-200">
+                        <img alt="Pothos Plant - Climbing Vine Indoor Plant" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://images.unsplash.com/photo-1520763185298-1b434c919eba?w=400&h=500&fit=crop"/>
+                    </div>
+                    <div class="p-6 bg-white">
+                        <h4 class="font-bold text-lg text-primary mb-2">Pothos (Devil's Ivy)</h4>
+                        <p class="text-sm text-on-surface-variant mb-4">Trailing vine, perfect for shelves and walls</p>
+                        <div class="flex gap-2 flex-wrap">
+                            <span class="text-xs bg-primary-fixed text-primary px-3 py-1 rounded-full">Climbing</span>
+                            <span class="text-xs bg-primary-fixed text-primary px-3 py-1 rounded-full">Fast Growth</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Peace Lily -->
+                <div class="rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow group">
+                    <div class="relative h-64 overflow-hidden bg-gray-200">
+                        <img alt="Peace Lily - White Flowering Indoor Plant" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://images.unsplash.com/photo-1584654894007-11f3e392ca13?w=400&h=500&fit=crop"/>
+                    </div>
+                    <div class="p-6 bg-white">
+                        <h4 class="font-bold text-lg text-primary mb-2">Peace Lily</h4>
+                        <p class="text-sm text-on-surface-variant mb-4">Beautiful white flowers, excellent air purifier</p>
+                        <div class="flex gap-2 flex-wrap">
+                            <span class="text-xs bg-primary-fixed text-primary px-3 py-1 rounded-full">Flowers</span>
+                            <span class="text-xs bg-primary-fixed text-primary px-3 py-1 rounded-full">Elegant</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Monstera Deliciosa -->
+                <div class="rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow group">
+                    <div class="relative h-64 overflow-hidden bg-gray-200">
+                        <img alt="Monstera Deliciosa - Large Green Tropical Plant" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://images.unsplash.com/photo-1572694664800-25773cccdf40?w=400&h=500&fit=crop"/>
+                    </div>
+                    <div class="p-6 bg-white">
+                        <h4 class="font-bold text-lg text-primary mb-2">Monstera Deliciosa</h4>
+                        <p class="text-sm text-on-surface-variant mb-4">Statement plant with iconic split leaves</p>
+                        <div class="flex gap-2 flex-wrap">
+                            <span class="text-xs bg-primary-fixed text-primary px-3 py-1 rounded-full">Bold</span>
+                            <span class="text-xs bg-primary-fixed text-primary px-3 py-1 rounded-full">Trendy</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section class="py-24 bg-surface overflow-hidden" id="portfolio">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="mb-16 flex flex-col md:flex-row md:items-end justify-between gap-8">
+                <div class="max-w-xl">
+                    <h3 class="font-headline text-4xl text-primary">Space Transformations</h3>
+                    <p class="text-on-surface-variant mt-4">Witness how we convert industrial spaces into botanical havens. Explore our complete gallery with 50+ projects.</p>
+                </div>
+                <a href="gallery.html" class="text-primary font-bold flex items-center gap-2 hover:translate-x-2 transition-transform">
+                    View Full Gallery <span class="material-symbols-outlined">arrow_forward</span>
+                </a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6 h-[800px] md:h-[600px]">
+                <div class="md:col-span-8 rounded-3xl overflow-hidden relative group">
+                    <img alt="Corporate Office with Green Wall Installation" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=800&h=600&fit=crop"/>
+                    <div class="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-primary/80 to-transparent">
+                        <p class="text-on-primary font-bold">Corporate Green Wall Installation</p>
+                        <p class="text-on-primary-container text-sm">Vertical Garden for Modern Office Spaces</p>
+                    </div>
+                </div>
+                <div class="md:col-span-4 grid grid-rows-2 gap-6">
+                    <div class="rounded-3xl overflow-hidden relative group">
+                        <img alt="Indoor Plant Display in Clinic Reception" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=400&h=400&fit=crop"/>
+                        <div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-primary/60 to-transparent">
+                            <p class="text-white text-sm font-bold">Clinic Plant Setup</p>
+                        </div>
+                    </div>
+                    <div class="rounded-3xl overflow-hidden relative group">
+                        <img alt="Home Garden Landscaping with Tropical Plants" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=400&h=400&fit=crop"/>
+                        <div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                        <div class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-primary/60 to-transparent">
+                            <p class="text-white text-sm font-bold">Residential Landscaping</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Plant Gallery -->
+            <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="rounded-2xl overflow-hidden relative group h-80">
+                    <img alt="Green Plant in Modern Interior Design" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://images.unsplash.com/photo-1511497584788-876760111969?w=400&h=500&fit=crop"/>
+                    <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                        <span class="text-white font-bold">Modern Plant Display</span>
+                    </div>
+                </div>
+                <div class="rounded-2xl overflow-hidden relative group h-80">
+                    <img alt="Potted Plants Collection for Office Decoration" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=400&h=500&fit=crop"/>
+                    <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                        <span class="text-white font-bold">Plant Collection</span>
+                    </div>
+                </div>
+                <div class="rounded-2xl overflow-hidden relative group h-80">
+                    <img alt="Fresh Green Foliage for Indoor Air Purification" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://images.unsplash.com/photo-1525498128493-380d1990a112?w=400&h=500&fit=crop"/>
+                    <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                        <span class="text-white font-bold">Fresh Foliage</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="py-24 bg-surface-container-low" id="how-it-works">
+        <div class="max-w-7xl mx-auto px-8">
+            <h3 class="font-headline text-4xl text-primary text-center mb-20">The Path to Your Sanctuary</h3>
+            <div class="relative">
+                <div class="hidden md:block absolute top-1/2 left-0 w-full h-px bg-outline-variant/30 -translate-y-1/2"></div>
+                <div class="grid md:grid-cols-4 gap-12">
+                    <!-- Step 1 -->
+                    <div class="relative bg-surface p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+                        <div class="w-12 h-12 bg-primary text-on-primary rounded-full flex items-center justify-center font-bold text-xl mb-6 relative z-10">1</div>
+                        <h5 class="font-bold text-lg mb-2">Site Visit</h5>
+                        <p class="text-on-surface-variant text-sm">We analyze lighting, humidity, and your existing interior aesthetic.</p>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="relative bg-surface p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+                        <div class="w-12 h-12 bg-primary text-on-primary rounded-full flex items-center justify-center font-bold text-xl mb-6 relative z-10">2</div>
+                        <h5 class="font-bold text-lg mb-2">Selection &amp; Design</h5>
+                        <p class="text-on-surface-variant text-sm">Curating species that will thrive in your specific micro-climate.</p>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="relative bg-surface p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+                        <div class="w-12 h-12 bg-primary text-on-primary rounded-full flex items-center justify-center font-bold text-xl mb-6 relative z-10">3</div>
+                        <h5 class="font-bold text-lg mb-2">Installation</h5>
+                        <p class="text-on-surface-variant text-sm">White-glove setup with no disruption to your daily operations.</p>
+                    </div>
+                    <!-- Step 4 -->
+                    <div class="relative bg-surface p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+                        <div class="w-12 h-12 bg-primary text-on-primary rounded-full flex items-center justify-center font-bold text-xl mb-6 relative z-10">4</div>
+                        <h5 class="font-bold text-lg mb-2">Maintenance</h5>
+                        <p class="text-on-surface-variant text-sm">Expert horticultural care to ensure your greens stay vibrant forever.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="py-24 bg-surface">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="grid md:grid-cols-3 gap-8" id="testimonials-carousel">
+                <div class="bg-surface-container p-10 rounded-[2rem] border border-outline-variant/10">
+                    <div class="flex text-primary mb-6">
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">star</span>
+                    </div>
+                    <p class="text-on-surface text-lg mb-8 italic">"Vrukshvalli completely changed the energy of our clinic. Patients often comment on how peaceful the waiting area feels now."</p>
+                    <div>
+                        <p class="font-bold">Dr. Rajesh Kulkarni</p>
+                        <p class="text-on-surface-variant text-sm">Medical Director, Pune Orthopedic Centre</p>
+                    </div>
+                </div>
+                <div class="bg-primary text-on-primary p-10 rounded-[2rem] transform md:-translate-y-8">
+                    <div class="flex text-on-primary-container mb-6">
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">star</span>
+                    </div>
+                    <p class="text-on-primary text-lg mb-8 italic">"Their maintenance-free service is the real deal. I haven't touched a watering can in six months, yet my office looks like a tropical resort."</p>
+                    <div>
+                        <p class="font-bold">Ananya Deshpande</p>
+                        <p class="text-on-primary-container text-sm">CEO, NexGen Tech Solutions</p>
+                    </div>
+                </div>
+                <div class="bg-surface-container p-10 rounded-[2rem] border border-outline-variant/10">
+                    <div class="flex text-primary mb-6">
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">star</span>
+                    </div>
+                    <p class="text-on-surface text-lg mb-8 italic">"Professional, punctual, and highly knowledgeable. They didn't just sell plants; they designed an ecosystem for our residential complex."</p>
+                    <div>
+                        <p class="font-bold">Sunil Mehta</p>
+                        <p class="text-on-surface-variant text-sm">Secretary, Silver Oaks Society</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="py-24 px-8">
+        <div class="max-w-5xl mx-auto bg-primary-container rounded-[3rem] p-12 md:p-20 text-center relative overflow-hidden">
+            <div class="absolute top-0 right-0 p-12 opacity-10">
+                <span class="material-symbols-outlined text-[12rem]" data-icon="potted_plant">potted_plant</span>
+            </div>
+            <h3 class="font-headline text-4xl md:text-5xl text-on-primary mb-8 relative z-10">Experience the difference for yourself.</h3>
+            <p class="text-on-primary-container text-xl mb-12 max-w-2xl mx-auto relative z-10">Get a Free Trial Setup for your office or clinic. See how a touch of green can revitalize your space.</p>
+            <div class="flex flex-col sm:flex-row gap-6 justify-center relative z-10">
+                <button class="bg-primary text-on-primary px-10 py-5 rounded-2xl font-bold hover:scale-105 transition-transform">Schedule Appointment</button>
+                <button class="bg-surface-container-lowest text-primary px-10 py-5 rounded-2xl font-bold hover:scale-105 transition-transform flex items-center justify-center gap-2">
+                    <span class="material-symbols-outlined" data-icon="chat">chat</span> WhatsApp Now
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOCATION MAP -->
+    <section class="py-12 bg-surface">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="rounded-3xl overflow-hidden shadow-lg h-96">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3783.0541699999996!2d73.7415479!3d18.635218!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2bb5120d5ba65%3A0x838084a041a92e10!2sVrukshvalli%20The%20Plants%20Mall!5e0!3m2!1sen!2sin!4v1713357600000" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT/BOOKING -->
+    <section class="py-24 bg-surface-container-low" id="contact-form">
+        <div class="max-w-7xl mx-auto px-8 grid md:grid-cols-2 gap-20 items-center">
+            <div>
+                <h3 class="font-headline text-4xl text-primary mb-6">Let's start your botanical journey.</h3>
+                <p class="text-on-surface-variant text-lg mb-10">Fill out the form and our horticultural consultant will reach out within 24 hours to schedule your free site visit.</p>
+                <div class="space-y-6">
+                    <div class="flex items-center gap-4">
+                        <span class="material-symbols-outlined text-primary p-3 bg-primary-fixed rounded-xl" data-icon="location_on">location_on</span>
+                        <div>
+                            <p class="font-medium">Vrukshvalli The Plants Mall</p>
+                            <p class="text-on-surface-variant text-sm">HSR Layout, Pune - 411045</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <span class="material-symbols-outlined text-primary p-3 bg-primary-fixed rounded-xl" data-icon="phone_in_talk">phone_in_talk</span>
+                        <a href="tel:+919156649867" class="font-medium hover:text-primary transition">+91 91566 49867</a>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <span class="material-symbols-outlined text-primary p-3 bg-primary-fixed rounded-xl" data-icon="schedule">schedule</span>
+                        <p class="font-medium">Mon-Sat: 10AM - 6PM | Sun: 11AM - 5PM</p>
+                    </div>
+                    <a href="https://www.google.com/maps/place/Vrukshvalli+The+Plants+Mall/@18.635218,73.7415479,971m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3bc2bb5120d5ba65:0x838084a041a92e10!8m2!3d18.635218!4d73.7415479!16s%2Fg%2F11rycrgj9x!18m1!1e1?entry=ttu" target="_blank" class="inline-flex items-center gap-2 text-primary font-bold hover:text-primary/80 transition mt-2">
+                        <span class="material-symbols-outlined">directions</span> Get Directions on Google Maps
+                    </a>
+                </div>
+            </div>
+            <div class="bg-surface-container-lowest p-10 rounded-3xl shadow-xl">
+                <form class="space-y-6">
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-xs font-bold uppercase tracking-widest text-outline">Full Name</label>
+                            <input class="w-full bg-transparent border-b-2 border-outline-variant/40 focus:border-primary transition-colors py-2 outline-none" type="text" name="fullName" required/>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-xs font-bold uppercase tracking-widest text-outline">Phone Number</label>
+                            <input class="w-full bg-transparent border-b-2 border-outline-variant/40 focus:border-primary transition-colors py-2 outline-none" type="tel" name="phone" required/>
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-xs font-bold uppercase tracking-widest text-outline">Location / Area</label>
+                        <input class="w-full bg-transparent border-b-2 border-outline-variant/40 focus:border-primary transition-colors py-2 outline-none" type="text" name="location" required/>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-xs font-bold uppercase tracking-widest text-outline">Space Type</label>
+                        <select class="w-full bg-transparent border-b-2 border-outline-variant/40 focus:border-primary transition-colors py-2 outline-none" name="spaceType" required>
+                            <option value="">Select a space type</option>
+                            <option>Private Clinic</option>
+                            <option>Corporate Office</option>
+                            <option>Residential Society</option>
+                            <option>Individual Home</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="w-full bg-primary text-on-primary py-5 rounded-xl font-bold hover:shadow-lg transition-shadow mt-6">Request Free Site Visit</button>
+                </form>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-[#061b0e] py-16">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 max-w-7xl mx-auto">
+        <div class="space-y-6">
+            <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary" data-icon="park">park</span>
+                <h4 class="font-serif text-xl text-[#061b0e] dark:text-[#f4f3f2]">Vrukshvalli</h4>
+            </div>
+            <p class="text-sm text-[#1b3022]/70 leading-relaxed">Pioneering biophilic design in Pune since 2018. Creating sanctuaries in every workspace.</p>
+        </div>
+        <div>
+            <h5 class="font-sans text-sm tracking-wide uppercase font-bold text-primary mb-6">Services</h5>
+            <ul class="space-y-4 text-sm text-[#1b3022]/60">
+                <li><a class="hover:text-[#061b0e] underline-offset-4 hover:underline" href="#services">Clinic Plant Hire</a></li>
+                <li><a class="hover:text-[#061b0e] underline-offset-4 hover:underline" href="#services">Office Landscaping</a></li>
+                <li><a class="hover:text-[#061b0e] underline-offset-4 hover:underline" href="#services">Maintenance Plans</a></li>
+                <li><a class="hover:text-[#061b0e] underline-offset-4 hover:underline" href="#services">Vertical Gardens</a></li>
+            </ul>
+        </div>
+        <div>
+            <h5 class="font-sans text-sm tracking-wide uppercase font-bold text-primary mb-6">Company</h5>
+            <ul class="space-y-4 text-sm text-[#1b3022]/60">
+                <li><a class="hover:text-[#061b0e] underline-offset-4 hover:underline" href="#contact-form">Our Story</a></li>
+                <li><a class="hover:text-[#061b0e] underline-offset-4 hover:underline" href="gallery.html">Gallery</a></li>
+                <li><a class="hover:text-[#061b0e] underline-offset-4 hover:underline" href="sustainability.html">Sustainability</a></li>
+                <li><a class="hover:text-[#061b0e] underline-offset-4 hover:underline" href="location.html">Visit Us</a></li>
+            </ul>
+        </div>
+        <div>
+            <h5 class="font-sans text-sm tracking-wide uppercase font-bold text-primary mb-6">Connect</h5>
+            <ul class="space-y-4 text-sm text-[#1b3022]/60">
+                <li><a class="hover:text-[#061b0e] underline-offset-4 hover:underline" href="https://linkedin.com" target="_blank">LinkedIn</a></li>
+                <li><a class="hover:text-[#061b0e] underline-offset-4 hover:underline" href="https://instagram.com" target="_blank">Instagram</a></li>
+                <li><a class="hover:text-[#061b0e] underline-offset-4 hover:underline" href="https://facebook.com" target="_blank">Facebook</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-12 mt-16 pt-8 border-t border-outline-variant/20 flex flex-col md:flex-row justify-between gap-4">
+        <p class="font-sans text-xs tracking-wide uppercase text-[#1b3022]/50">© 2024 Vrukshvalli Plants &amp; Mall. All rights reserved.</p>
+        <p class="font-sans text-xs tracking-wide uppercase text-[#1b3022]/50">Main Road, Baner, Pune - 411045</p>
+    </div>
+</footer>
+
+<!-- Scripts -->
+<script src="main.js"></script>
+<script src="enhanced-features.js"></script>
+<script src="advanced-features.js"></script>
+<script src="optimization.js"></script>
+
+</body>
+</html>

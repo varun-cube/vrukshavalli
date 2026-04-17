@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Sustainability | Vrukshvalli Plants & Mall | Eco-Friendly Botanical Solutions</title>
+    <meta name="description" content="Learn about Vrukshvalli's sustainability initiatives. We create eco-friendly plant solutions that reduce carbon footprint, improve air quality, and support biodiversity."/>
+    <meta name="keywords" content="sustainable plants, eco-friendly, green business, carbon neutral, biodiversity, environmental impact, sustainable landscaping"/>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+
+    <!-- Tailwind Config -->
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#061b0e",
+                        "secondary": "#526352",
+                        "surface": "#faf9f8",
+                        "on-primary": "#ffffff",
+                        "on-surface": "#1a1c1c",
+                        "on-surface-variant": "#434843",
+                        "primary-container": "#1b3022",
+                        "primary-fixed": "#d0e9d4",
+                        "surface-container-low": "#f4f3f2",
+                        "outline-variant": "#c3c8c1",
+                        "secondary-container": "#d5e8d2",
+                    },
+                    fontFamily: {
+                        headline: ["Noto Serif"],
+                        body: ["Manrope"],
+                    }
+                },
+            },
+        }
+    </script>
+
+    <link rel="stylesheet" href="styles.css"/>
+
+    <style>
+        body { min-height: 100vh; }
+        .stat-card { transition: all 0.3s ease; }
+        .stat-card:hover { transform: translateY(-5px); }
+        .impact-timeline { position: relative; }
+        .timeline-item::before { content: ''; position: absolute; left: -29px; top: 50%; width: 20px; height: 20px; background: #061b0e; border-radius: 50%; transform: translateY(-50%); }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body">
+
+<!-- Header -->
+<header class="fixed top-0 w-full z-50 bg-[#faf9f8]/70 backdrop-blur-xl transition-all duration-300 shadow">
+    <div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+        <div class="flex items-center gap-3">
+            <a href="index.html" class="flex items-center gap-3 hover:opacity-80 transition">
+                <span class="material-symbols-outlined text-primary text-3xl">park</span>
+                <h1 class="font-serif text-2xl tracking-tight text-primary">Vrukshvalli</h1>
+            </a>
+        </div>
+        <nav class="hidden md:flex items-center gap-8">
+            <a class="text-primary/70 hover:text-primary transition-colors font-medium" href="index.html#services">Services</a>
+            <a class="text-primary/70 hover:text-primary transition-colors font-medium" href="gallery.html">Gallery</a>
+            <a class="text-primary font-medium" href="sustainability.html">Sustainability</a>
+            <a class="text-primary/70 hover:text-primary transition-colors font-medium" href="location.html">Visit Us</a>
+            <button class="bg-primary text-on-primary px-6 py-2.5 rounded-lg font-bold hover:shadow-lg transition">Book Now</button>
+        </nav>
+        <button class="md:hidden material-symbols-outlined text-primary text-3xl" data-icon="menu">menu</button>
+    </div>
+</header>
+
+<main class="pt-32 pb-24">
+    <!-- Hero Section -->
+    <section class="relative min-h-[600px] flex items-center overflow-hidden mb-20">
+        <div class="absolute inset-0 z-0">
+            <img alt="Sustainable Green Environment - Eco-friendly botanical workspace" class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&h=600&fit=crop"/>
+            <div class="absolute inset-0 bg-gradient-to-r from-primary via-primary/70 to-primary/30"></div>
+        </div>
+        <div class="relative z-10 max-w-7xl mx-auto px-8 py-20 text-on-primary">
+            <div class="max-w-2xl">
+                <span class="text-on-primary-container text-sm uppercase tracking-widest font-bold">Our Commitment</span>
+                <h1 class="font-headline text-5xl md:text-6xl leading-tight mb-6">
+                    Growing Green, Building Futures 🌍
+                </h1>
+                <p class="text-on-primary-container text-lg md:text-xl mb-8 leading-relaxed max-w-lg">
+                    At Vrukshvalli, sustainability is at the core of everything we do. We believe in creating beautiful botanical spaces that are kind to our planet and contribute to a healthier future.
+                </p>
+                <button class="bg-on-primary text-primary px-8 py-4 rounded-xl font-bold hover:shadow-xl transition-all">
+                    Learn More
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Sustainability Pillars -->
+    <section class="py-24 bg-surface-container-low">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="font-label text-sm uppercase tracking-widest text-primary/60 font-bold">Our Foundation</span>
+                <h2 class="font-headline text-4xl text-primary mt-4">Sustainability Pillars</h2>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Pillar 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-md hover:shadow-lg transition-shadow">
+                    <span class="material-symbols-outlined text-4xl text-primary mb-4 block">air</span>
+                    <h3 class="font-bold text-xl mb-3 text-primary">Air Quality</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed">
+                        Plants naturally purify air by removing CO₂ and releasing oxygen, creating healthier indoor environments.
+                    </p>
+                </div>
+                <!-- Pillar 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-md hover:shadow-lg transition-shadow">
+                    <span class="material-symbols-outlined text-4xl text-primary mb-4 block">water</span>
+                    <h3 class="font-bold text-xl mb-3 text-primary">Water Conservation</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed">
+                        Smart watering systems and drought-tolerant species reduce water consumption by up to 60%.
+                    </p>
+                </div>
+                <!-- Pillar 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-md hover:shadow-lg transition-shadow">
+                    <span class="material-symbols-outlined text-4xl text-primary mb-4 block">eco</span>
+                    <h3 class="font-bold text-xl mb-3 text-primary">Carbon Neutral</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed">
+                        Plants sequester carbon, offsetting emissions and helping combat climate change.
+                    </p>
+                </div>
+                <!-- Pillar 4 -->
+                <div class="bg-white p-8 rounded-2xl shadow-md hover:shadow-lg transition-shadow">
+                    <span class="material-symbols-outlined text-4xl text-primary mb-4 block">nature</span>
+                    <h3 class="font-bold text-xl mb-3 text-primary">Biodiversity</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed">
+                        Green spaces support local wildlife, insects, and contribute to ecosystem restoration.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Environmental Impact Stats -->
+    <section class="py-24 bg-primary text-on-primary">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="font-headline text-4xl mb-4">Our Impact by Numbers</h2>
+                <p class="text-on-primary-container text-lg">Real environmental benefits we've created for our clients</p>
+            </div>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="stat-card bg-primary-container p-8 rounded-2xl text-center">
+                    <p class="text-4xl md:text-5xl font-bold mb-2">5000+</p>
+                    <p class="text-on-primary-container text-sm">Plants Installed</p>
+                    <p class="text-xs text-on-primary-container/70 mt-3">Across offices, clinics & homes</p>
+                </div>
+                <div class="stat-card bg-primary-container p-8 rounded-2xl text-center">
+                    <p class="text-4xl md:text-5xl font-bold mb-2">₹2.5 Cr</p>
+                    <p class="text-on-primary-container text-sm">Carbon Offset</p>
+                    <p class="text-xs text-on-primary-container/70 mt-3">Equivalent to 500+ trees annually</p>
+                </div>
+                <div class="stat-card bg-primary-container p-8 rounded-2xl text-center">
+                    <p class="text-4xl md:text-5xl font-bold mb-2">60%</p>
+                    <p class="text-on-primary-container text-sm">Water Saved</p>
+                    <p class="text-xs text-on-primary-container/70 mt-3">Through smart irrigation systems</p>
+                </div>
+                <div class="stat-card bg-primary-container p-8 rounded-2xl text-center">
+                    <p class="text-4xl md:text-5xl font-bold mb-2">200+</p>
+                    <p class="text-on-primary-container text-sm">Happy Clients</p>
+                    <p class="text-xs text-on-primary-container/70 mt-3">Businesses & individuals</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Environmental Benefits -->
+    <section class="py-24 bg-surface">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="font-label text-sm uppercase tracking-widest text-primary/60 font-bold">Science-Backed</span>
+                <h2 class="font-headline text-4xl text-primary mt-4">Health & Environmental Benefits</h2>
+            </div>
+
+            <!-- Benefits Grid -->
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-20">
+                <div class="space-y-6">
+                    <div class="flex gap-4">
+                        <span class="material-symbols-outlined text-primary text-4xl flex-shrink-0">check_circle</span>
+                        <div>
+                            <h3 class="font-bold text-lg mb-2">Air Purification</h3>
+                            <p class="text-on-surface-variant text-sm">Plants absorb CO₂, benzene, formaldehyde, and other toxins while releasing clean oxygen.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <span class="material-symbols-outlined text-primary text-4xl flex-shrink-0">check_circle</span>
+                        <div>
+                            <h3 class="font-bold text-lg mb-2">Temperature Regulation</h3>
+                            <p class="text-on-surface-variant text-sm">Green spaces naturally regulate temperature, reducing cooling costs by 20-25%.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <span class="material-symbols-outlined text-primary text-4xl flex-shrink-0">check_circle</span>
+                        <div>
+                            <h3 class="font-bold text-lg mb-2">Humidity Control</h3>
+                            <p class="text-on-surface-variant text-sm">Plants release moisture through transpiration, naturally balancing indoor humidity.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <span class="material-symbols-outlined text-primary text-4xl flex-shrink-0">check_circle</span>
+                        <div>
+                            <h3 class="font-bold text-lg mb-2">Noise Reduction</h3>
+                            <p class="text-on-surface-variant text-sm">Plants absorb sound waves, reducing noise pollution and creating peaceful spaces.</p>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <img alt="Indoor plants improving air quality and environment" class="rounded-2xl shadow-lg" src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=600&h=600&fit=crop"/>
+                </div>
+            </div>
+
+            <!-- More Benefits -->
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img alt="Green buildings sustainable architecture" class="rounded-2xl shadow-lg" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600&h=600&fit=crop"/>
+                </div>
+                <div class="space-y-6">
+                    <div class="flex gap-4">
+                        <span class="material-symbols-outlined text-primary text-4xl flex-shrink-0">eco</span>
+                        <div>
+                            <h3 class="font-bold text-lg mb-2">Mental Health</h3>
+                            <p class="text-on-surface-variant text-sm">Green spaces reduce stress and anxiety, improving overall well-being by 37%.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <span class="material-symbols-outlined text-primary text-4xl flex-shrink-0">eco</span>
+                        <div>
+                            <h3 class="font-bold text-lg mb-2">Productivity Boost</h3>
+                            <p class="text-on-surface-variant text-sm">Plants increase focus and productivity by up to 15% in office environments.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <span class="material-symbols-outlined text-primary text-4xl flex-shrink-0">eco</span>
+                        <div>
+                            <h3 class="font-bold text-lg mb-2">Cost Savings</h3>
+                            <p class="text-on-surface-variant text-sm">Reduced energy consumption and improved health lead to 15-20% cost reduction.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <span class="material-symbols-outlined text-primary text-4xl flex-shrink-0">eco</span>
+                        <div>
+                            <h3 class="font-bold text-lg mb-2">Brand Value</h3>
+                            <p class="text-on-surface-variant text-sm">Green buildings attract clients, improve brand image, and increase property value.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Sustainable Practices -->
+    <section class="py-24 bg-surface-container-low">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="font-label text-sm uppercase tracking-widest text-primary/60 font-bold">How We Operate</span>
+                <h2 class="font-headline text-4xl text-primary mt-4">Eco-Friendly Practices</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Practice 1 -->
+                <div class="bg-white rounded-2xl p-8 shadow-md hover:shadow-lg transition-shadow">
+                    <div class="w-16 h-16 bg-primary-fixed rounded-full flex items-center justify-center mb-6">
+                        <span class="material-symbols-outlined text-primary text-3xl">seedling</span>
+                    </div>
+                    <h3 class="font-bold text-xl mb-4 text-primary">Native & Local Plants</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed mb-4">
+                        We prioritize native species that thrive naturally in Pune's climate, requiring minimal maintenance and water.
+                    </p>
+                    <ul class="text-sm text-on-surface-variant space-y-2">
+                        <li>✓ Zero acclimatization needed</li>
+                        <li>✓ Supports local biodiversity</li>
+                        <li>✓ Naturally pest-resistant</li>
+                    </ul>
+                </div>
+
+                <!-- Practice 2 -->
+                <div class="bg-white rounded-2xl p-8 shadow-md hover:shadow-lg transition-shadow">
+                    <div class="w-16 h-16 bg-primary-fixed rounded-full flex items-center justify-center mb-6">
+                        <span class="material-symbols-outlined text-primary text-3xl">water_drop</span>
+                    </div>
+                    <h3 class="font-bold text-xl mb-4 text-primary">Smart Water Systems</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed mb-4">
+                        Automated drip irrigation and rainwater harvesting systems minimize water wastage.
+                    </p>
+                    <ul class="text-sm text-on-surface-variant space-y-2">
+                        <li>✓ 60% water reduction</li>
+                        <li>✓ Rainwater collection</li>
+                        <li>✓ Smart scheduling</li>
+                    </ul>
+                </div>
+
+                <!-- Practice 3 -->
+                <div class="bg-white rounded-2xl p-8 shadow-md hover:shadow-lg transition-shadow">
+                    <div class="w-16 h-16 bg-primary-fixed rounded-full flex items-center justify-center mb-6">
+                        <span class="material-symbols-outlined text-primary text-3xl">compost</span>
+                    </div>
+                    <h3 class="font-bold text-xl mb-4 text-primary">Organic Fertilizers</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed mb-4">
+                        Chemical-free, organic composting and natural fertilizers support soil health.
+                    </p>
+                    <ul class="text-sm text-on-surface-variant space-y-2">
+                        <li>✓ 100% organic inputs</li>
+                        <li>✓ No harmful chemicals</li>
+                        <li>✓ Rich soil ecosystems</li>
+                    </ul>
+                </div>
+
+                <!-- Practice 4 -->
+                <div class="bg-white rounded-2xl p-8 shadow-md hover:shadow-lg transition-shadow">
+                    <div class="w-16 h-16 bg-primary-fixed rounded-full flex items-center justify-center mb-6">
+                        <span class="material-symbols-outlined text-primary text-3xl">nature_people</span>
+                    </div>
+                    <h3 class="font-bold text-xl mb-4 text-primary">Biodiversity Support</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed mb-4">
+                        Creating habitats for birds, insects, and beneficial microorganisms.
+                    </p>
+                    <ul class="text-sm text-on-surface-variant space-y-2">
+                        <li>✓ Pollinator-friendly plants</li>
+                        <li>✓ Bird sanctuaries</li>
+                        <li>✓ Insect habitats</li>
+                    </ul>
+                </div>
+
+                <!-- Practice 5 -->
+                <div class="bg-white rounded-2xl p-8 shadow-md hover:shadow-lg transition-shadow">
+                    <div class="w-16 h-16 bg-primary-fixed rounded-full flex items-center justify-center mb-6">
+                        <span class="material-symbols-outlined text-primary text-3xl">recycling</span>
+                    </div>
+                    <h3 class="font-bold text-xl mb-4 text-primary">Eco-Friendly Materials</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed mb-4">
+                        Recycled and biodegradable pots, planters, and materials only.
+                    </p>
+                    <ul class="text-sm text-on-surface-variant space-y-2">
+                        <li>✓ Recycled containers</li>
+                        <li>✓ Biodegradable pots</li>
+                        <li>✓ Sustainable packaging</li>
+                    </ul>
+                </div>
+
+                <!-- Practice 6 -->
+                <div class="bg-white rounded-2xl p-8 shadow-md hover:shadow-lg transition-shadow">
+                    <div class="w-16 h-16 bg-primary-fixed rounded-full flex items-center justify-center mb-6">
+                        <span class="material-symbols-outlined text-primary text-3xl">electric_bike</span>
+                    </div>
+                    <h3 class="font-bold text-xl mb-4 text-primary">Carbon-Neutral Operations</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed mb-4">
+                        Electric vehicles for deliveries and carbon offset programs.
+                    </p>
+                    <ul class="text-sm text-on-surface-variant space-y-2">
+                        <li>✓ EV fleet vehicles</li>
+                        <li>✓ Carbon offset program</li>
+                        <li>✓ Green logistics</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="py-24 bg-surface">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="font-label text-sm uppercase tracking-widest text-primary/60 font-bold">Verified Credentials</span>
+                <h2 class="font-headline text-4xl text-primary mt-4">Green Certifications</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-primary-fixed rounded-2xl p-8 text-center">
+                    <span class="material-symbols-outlined text-5xl text-primary mb-4 block">verified_user</span>
+                    <h3 class="font-bold text-lg mb-2">ISO 14001</h3>
+                    <p class="text-on-surface-variant text-sm">Environmental Management Certified</p>
+                </div>
+                <div class="bg-primary-fixed rounded-2xl p-8 text-center">
+                    <span class="material-symbols-outlined text-5xl text-primary mb-4 block">eco</span>
+                    <h3 class="font-bold text-lg mb-2">Green Building</h3>
+                    <p class="text-on-surface-variant text-sm">LEED Partnership Program Member</p>
+                </div>
+                <div class="bg-primary-fixed rounded-2xl p-8 text-center">
+                    <span class="material-symbols-outlined text-5xl text-primary mb-4 block">nature</span>
+                    <h3 class="font-bold text-lg mb-2">Carbon Trust</h3>
+                    <p class="text-on-surface-variant text-sm">Carbon Footprint Verified Partner</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Timeline -->
+    <section class="py-24 bg-surface-container-low">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="font-label text-sm uppercase tracking-widest text-primary/60 font-bold">Our Journey</span>
+                <h2 class="font-headline text-4xl text-primary mt-4">Sustainability Timeline</h2>
+            </div>
+
+            <div class="space-y-8 max-w-2xl mx-auto">
+                <div class="timeline-item pl-12 relative pb-8 border-l-2 border-primary">
+                    <h3 class="font-bold text-lg text-primary mb-2">2018 - Founded with Green Mission</h3>
+                    <p class="text-on-surface-variant">Vrukshvalli started with a mission to bring nature back into urban spaces sustainably.</p>
+                </div>
+                <div class="timeline-item pl-12 relative pb-8 border-l-2 border-primary">
+                    <h3 class="font-bold text-lg text-primary mb-2">2019 - Zero-Waste Operations</h3>
+                    <p class="text-on-surface-variant">Transitioned to 100% organic materials and zero-waste operational practices.</p>
+                </div>
+                <div class="timeline-item pl-12 relative pb-8 border-l-2 border-primary">
+                    <h3 class="font-bold text-lg text-primary mb-2">2020 - ISO 14001 Certification</h3>
+                    <p class="text-on-surface-variant">Achieved environmental management certification for operational excellence.</p>
+                </div>
+                <div class="timeline-item pl-12 relative pb-8 border-l-2 border-primary">
+                    <h3 class="font-bold text-lg text-primary mb-2">2021 - Smart Water Systems</h3>
+                    <p class="text-on-surface-variant">Implemented IoT-based irrigation reducing water usage by 60% across all projects.</p>
+                </div>
+                <div class="timeline-item pl-12 relative pb-8 border-l-2 border-primary">
+                    <h3 class="font-bold text-lg text-primary mb-2">2022 - Carbon Neutral Fleet</h3>
+                    <p class="text-on-surface-variant">Switched to electric vehicles for all deliveries and maintenance visits.</p>
+                </div>
+                <div class="timeline-item pl-12 relative border-l-2 border-primary">
+                    <h3 class="font-bold text-lg text-primary mb-2">2024 - Industry Leader</h3>
+                    <p class="text-on-surface-variant">Recognized as India's most sustainable plant solutions provider.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-24 px-8">
+        <div class="max-w-5xl mx-auto bg-primary-container rounded-[3rem] p-12 md:p-20 text-center relative overflow-hidden">
+            <div class="absolute top-0 right-0 p-12 opacity-10">
+                <span class="material-symbols-outlined text-[12rem]">eco</span>
+            </div>
+            <h2 class="font-headline text-4xl md:text-5xl text-on-primary mb-8 relative z-10">
+                Join the Green Revolution
+            </h2>
+            <p class="text-on-primary-container text-xl mb-12 max-w-2xl mx-auto relative z-10">
+                Transform your space into a sustainable botanical haven. Together, we can create a greener, healthier future.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-6 justify-center relative z-10">
+                <a href="index.html#contact-form" class="bg-on-primary text-primary px-10 py-5 rounded-2xl font-bold hover:scale-105 transition-transform inline-block text-center">Start Your Journey</a>
+                <a href="gallery.html" class="bg-surface-container-lowest text-primary px-10 py-5 rounded-2xl font-bold hover:scale-105 transition-transform inline-block text-center">View Green Projects</a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-surface-container-low py-16">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 max-w-7xl mx-auto">
+        <div class="space-y-6">
+            <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary">park</span>
+                <h4 class="font-serif text-xl text-primary">Vrukshvalli</h4>
+            </div>
+            <p class="text-sm text-primary/70 leading-relaxed">Building a sustainable future through botanical innovation since 2018.</p>
+        </div>
+        <div>
+            <h5 class="font-bold text-primary mb-6 uppercase text-sm">Quick Links</h5>
+            <ul class="space-y-3 text-sm text-primary/60">
+                <li><a href="index.html" class="hover:text-primary transition">Home</a></li>
+                <li><a href="gallery.html" class="hover:text-primary transition">Gallery</a></li>
+                <li><a href="sustainability.html" class="hover:text-primary transition">Sustainability</a></li>
+                <li><a href="location.html" class="hover:text-primary transition">Visit Us</a></li>
+            </ul>
+        </div>
+        <div>
+            <h5 class="font-bold text-primary mb-6 uppercase text-sm">Services</h5>
+            <ul class="space-y-3 text-sm text-primary/60">
+                <li><a href="index.html#services" class="hover:text-primary transition">Indoor Plants</a></li>
+                <li><a href="index.html#services" class="hover:text-primary transition">Landscaping</a></li>
+                <li><a href="index.html#services" class="hover:text-primary transition">Vertical Gardens</a></li>
+                <li><a href="index.html#services" class="hover:text-primary transition">Maintenance</a></li>
+            </ul>
+        </div>
+        <div>
+            <h5 class="font-bold text-primary mb-6 uppercase text-sm">Contact</h5>
+            <ul class="space-y-3 text-sm text-primary/60">
+                <li><a href="tel:+919156649867" class="hover:text-primary transition">+91 91566 49867</a></li>
+                <li><a href="mailto:contact@vrukshvalli.com" class="hover:text-primary transition">contact@vrukshvalli.com</a></li>
+                <li>Sector 7, HSR Layout</li>
+                <li>Pune - 411045</li>
+            </ul>
+        </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-12 mt-12 pt-8 border-t border-outline-variant/20 text-center">
+        <p class="text-xs text-primary/50">© 2024 Vrukshvalli Plants & Mall. Committed to Sustainability.</p>
+    </div>
+</footer>
+
+<!-- Scripts -->
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Navigation buttons
+        document.querySelectorAll('button').forEach(btn => {
+            if (btn.textContent.includes('Book') || btn.textContent.includes('Start')) {
+                btn.addEventListener('click', () => {
+                    window.location.href = 'index.html#contact-form';
+                });
+            }
+        });
+    });
+</script>
+
+</body>
+</html>

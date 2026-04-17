@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Visit Vrukshvalli | Plants Showroom in Pune | HSR Layout</title>
+    <meta name="description" content="Visit Vrukshvalli The Plants Mall in HSR Layout, Pune. Explore 50+ plant varieties, get expert advice, and find your perfect botanical solutions."/>
+    <meta name="keywords" content="Vrukshvalli showroom, plant nursery Pune, HSR Layout, visit us, plant shop"/>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+
+    <!-- Tailwind Config -->
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#061b0e",
+                        "secondary": "#526352",
+                        "surface": "#faf9f8",
+                        "on-primary": "#ffffff",
+                        "on-surface": "#1a1c1c",
+                        "on-surface-variant": "#434843",
+                        "primary-container": "#1b3022",
+                        "primary-fixed": "#d0e9d4",
+                        "surface-container-low": "#f4f3f2",
+                        "outline-variant": "#c3c8c1",
+                        "secondary-container": "#d5e8d2",
+                    },
+                    fontFamily: {
+                        headline: ["Noto Serif"],
+                        body: ["Manrope"],
+                    }
+                },
+            },
+        }
+    </script>
+
+    <link rel="stylesheet" href="styles.css"/>
+
+    <style>
+        body { min-height: 100vh; }
+        .hero-content { animation: slideUp 0.8s ease; }
+        @keyframes slideUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+        .feature-card { transition: all 0.3s ease; }
+        .feature-card:hover { transform: translateY(-8px); box-shadow: 0 25px 40px rgba(6, 27, 14, 0.1); }
+        .info-badge { animation: pulse 2s infinite; }
+        @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.7; } }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body">
+
+<!-- Header -->
+<header class="fixed top-0 w-full z-50 bg-[#faf9f8]/70 backdrop-blur-xl transition-all duration-300 shadow">
+    <div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+        <a href="index.html" class="flex items-center gap-3 hover:opacity-80 transition">
+            <span class="material-symbols-outlined text-primary text-3xl">park</span>
+            <h1 class="font-serif text-2xl tracking-tight text-primary">Vrukshvalli</h1>
+        </a>
+        <nav class="hidden md:flex items-center gap-8">
+            <a class="text-primary/70 hover:text-primary transition-colors font-medium" href="index.html#services">Services</a>
+            <a class="text-primary/70 hover:text-primary transition-colors font-medium" href="gallery.html">Gallery</a>
+            <a class="text-primary/70 hover:text-primary transition-colors font-medium" href="sustainability.html">Sustainability</a>
+            <a class="text-primary font-medium border-b-2 border-primary" href="location.html">Visit Us</a>
+            <button class="bg-primary text-on-primary px-6 py-2.5 rounded-lg font-bold hover:shadow-lg transition">Book Now</button>
+        </nav>
+        <button class="md:hidden material-symbols-outlined text-primary text-3xl" data-icon="menu">menu</button>
+    </div>
+</header>
+
+<main class="pt-20">
+    <!-- HERO SECTION - Full Width -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0">
+            <img alt="Vrukshvalli Plants Showroom Interior" class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1485149822369-8dd5c00b121b?w=1600&h=900&fit=crop"/>
+            <div class="absolute inset-0 bg-gradient-to-r from-primary via-primary/60 to-transparent"></div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 max-w-7xl mx-auto px-8 w-full">
+            <div class="max-w-2xl hero-content">
+                <div class="mb-8 inline-block">
+                    <span class="bg-on-primary/10 text-primary px-4 py-2 rounded-full text-sm font-bold uppercase tracking-widest backdrop-blur">
+                        🌿 Welcome to Our Green Paradise
+                    </span>
+                </div>
+
+                <h1 class="font-headline text-6xl md:text-7xl text-on-primary leading-tight mb-6">
+                    Visit Our Showroom
+                </h1>
+
+                <p class="text-on-primary-container text-xl md:text-2xl mb-10 leading-relaxed max-w-lg font-light">
+                    Explore 50+ plant varieties, meet our experts, and discover the perfect botanical solution for your space.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#map-section" class="inline-flex items-center justify-center gap-2 bg-on-primary text-primary px-8 py-4 rounded-xl font-bold hover:shadow-xl transition-all text-lg">
+                        <span class="material-symbols-outlined">location_on</span> Find Us
+                    </a>
+                    <a href="#booking" class="inline-flex items-center justify-center gap-2 bg-primary-fixed text-primary px-8 py-4 rounded-xl font-bold hover:bg-on-primary/20 transition-all text-lg">
+                        <span class="material-symbols-outlined">calendar_today</span> Schedule Visit
+                    </a>
+                </div>
+
+                <!-- Quick Info Below Hero -->
+                <div class="mt-20 grid grid-cols-3 gap-4 sm:gap-8 text-on-primary">
+                    <div class="text-center">
+                        <p class="text-4xl font-bold">50+</p>
+                        <p class="text-on-primary-container text-sm mt-1">Plant Varieties</p>
+                    </div>
+                    <div class="text-center border-l border-r border-on-primary/30">
+                        <p class="text-4xl font-bold">20+</p>
+                        <p class="text-on-primary-container text-sm mt-1">Expert Staff</p>
+                    </div>
+                    <div class="text-center">
+                        <p class="text-4xl font-bold">6K+</p>
+                        <p class="text-on-primary-container text-sm mt-1">Happy Customers</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOCATION HIGHLIGHT SECTION -->
+    <section class="py-24 bg-primary-fixed">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Location Card -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow">
+                    <span class="material-symbols-outlined text-5xl text-primary mb-4 block">location_on</span>
+                    <h3 class="font-bold text-xl mb-3">Location</h3>
+                    <p class="text-on-surface-variant font-medium mb-1">HSR Layout, Sector 7</p>
+                    <p class="text-on-surface-variant text-sm">Pune - 411045</p>
+                    <a href="https://www.google.com/maps/place/Vrukshvalli+The+Plants+Mall/@18.635218,73.7415479" target="_blank" class="text-primary font-bold text-sm mt-4 inline-flex items-center gap-1 hover:underline">
+                        View on Maps <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                    </a>
+                </div>
+
+                <!-- Hours Card -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow">
+                    <span class="material-symbols-outlined text-5xl text-primary mb-4 block">schedule</span>
+                    <h3 class="font-bold text-xl mb-4">Opening Hours</h3>
+                    <div class="space-y-2 text-on-surface-variant text-sm">
+                        <div class="flex justify-between">
+                            <span>Mon - Sat</span>
+                            <strong class="text-primary">10 AM - 6 PM</strong>
+                        </div>
+                        <div class="flex justify-between pt-2 border-t">
+                            <span>Sunday</span>
+                            <strong class="text-primary">11 AM - 5 PM</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Card -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow">
+                    <span class="material-symbols-outlined text-5xl text-primary mb-4 block">phone_in_talk</span>
+                    <h3 class="font-bold text-xl mb-3">Phone</h3>
+                    <a href="tel:+919156649867" class="text-primary font-bold text-lg hover:underline">
+                        +91 91566 49867
+                    </a>
+                    <p class="text-on-surface-variant text-sm mt-4">Call for enquiries, bookings & directions</p>
+                </div>
+
+                <!-- Email Card -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow">
+                    <span class="material-symbols-outlined text-5xl text-primary mb-4 block">mail</span>
+                    <h3 class="font-bold text-xl mb-3">Email</h3>
+                    <a href="mailto:contact@vrukshvalli.com" class="text-primary font-bold text-sm hover:underline break-all">
+                        contact@vrukshvalli.com
+                    </a>
+                    <p class="text-on-surface-variant text-sm mt-4">Response within 24 hours</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE MAP SECTION -->
+    <section class="py-12 bg-surface" id="map-section">
+        <div class="max-w-7xl mx-auto px-8">
+            <h2 class="font-headline text-4xl text-primary mb-8 text-center">Find Us on the Map</h2>
+            <div class="rounded-3xl overflow-hidden shadow-2xl h-96 md:h-[500px]">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3783.0541699999996!2d73.7415479!3d18.635218!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2bb5120d5ba65%3A0x838084a041a92e10!2sVrukshvalli%20The%20Plants%20Mall!5e0!3m2!1sen!2sin!4v1713357600000" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://www.google.com/maps/place/Vrukshvalli+The+Plants+Mall/@18.635218,73.7415479" target="_blank" class="inline-flex items-center justify-center gap-2 bg-primary text-on-primary px-8 py-4 rounded-xl font-bold hover:shadow-lg transition text-lg">
+                    <span class="material-symbols-outlined">open_in_new</span> Open in Google Maps
+                </a>
+                <a href="https://www.google.com/maps/dir//18.635218,73.7415479" target="_blank" class="inline-flex items-center justify-center gap-2 bg-primary-fixed text-primary px-8 py-4 rounded-xl font-bold hover:bg-on-primary/10 transition text-lg">
+                    <span class="material-symbols-outlined">navigation</span> Start Navigation
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SHOWROOM FEATURES -->
+    <section class="py-24 bg-surface-container-low">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="font-headline text-4xl text-primary mb-4">Experience Our Showroom</h2>
+                <p class="text-on-surface-variant text-lg">Everything you need to transform your space</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="feature-card bg-white rounded-2xl overflow-hidden shadow-md">
+                    <div class="h-48 bg-gradient-to-br from-primary-fixed to-primary/20 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-6xl text-primary">local_florist</span>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-bold text-xl mb-3 text-primary">50+ Plant Varieties</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed">
+                            From rare tropical species to air-purifying houseplants. Curated for quality and sustainability.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-card bg-white rounded-2xl overflow-hidden shadow-md">
+                    <div class="h-48 bg-gradient-to-br from-primary-fixed to-primary/20 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-6xl text-primary">person_check</span>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-bold text-xl mb-3 text-primary">Expert Consultants</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed">
+                            20+ trained horticulturists ready to provide personalized advice for your unique needs.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-card bg-white rounded-2xl overflow-hidden shadow-md">
+                    <div class="h-48 bg-gradient-to-br from-primary-fixed to-primary/20 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-6xl text-primary">design_services</span>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-bold text-xl mb-3 text-primary">Custom Solutions</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed">
+                            View plant arrangements, planters, and design mockups. Create your perfect botanical space.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="feature-card bg-white rounded-2xl overflow-hidden shadow-md">
+                    <div class="h-48 bg-gradient-to-br from-primary-fixed to-primary/20 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-6xl text-primary">card_giftcard</span>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-bold text-xl mb-3 text-primary">Exclusive Offers</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed">
+                            In-store specials, seasonal promotions, and loyalty programs available to showroom visitors.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="feature-card bg-white rounded-2xl overflow-hidden shadow-md">
+                    <div class="h-48 bg-gradient-to-br from-primary-fixed to-primary/20 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-6xl text-primary">school</span>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-bold text-xl mb-3 text-primary">Workshops</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed">
+                            Monthly plant care workshops and sustainability seminars conducted by our expert team.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="feature-card bg-white rounded-2xl overflow-hidden shadow-md">
+                    <div class="h-48 bg-gradient-to-br from-primary-fixed to-primary/20 flex items-center justify-center">
+                        <span class="material-symbols-outlined text-6xl text-primary">local_cafe</span>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-bold text-xl mb-3 text-primary">Comfortable Space</h3>
+                        <p class="text-on-surface-variant text-sm leading-relaxed">
+                            Relax in our peaceful botanical environment with seating areas to discuss your project.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW TO REACH SECTION -->
+    <section class="py-24 bg-surface">
+        <div class="max-w-7xl mx-auto px-8">
+            <h2 class="font-headline text-4xl text-primary text-center mb-16">How to Reach Us</h2>
+
+            <div class="grid md:grid-cols-3 gap-8 mb-16">
+                <!-- By Car -->
+                <div class="bg-primary-fixed rounded-2xl p-8 border-2 border-primary">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mb-6">
+                        <span class="material-symbols-outlined text-2xl text-on-primary">directions_car</span>
+                    </div>
+                    <h3 class="font-bold text-xl mb-4 text-primary">By Car</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed mb-4">
+                        Easy access from HSR Layout with ample parking available. Use your GPS or Google Maps for navigation.
+                    </p>
+                    <p class="text-xs font-bold text-primary">
+                        ⏱️ 15-20 minutes from Pune city center
+                    </p>
+                </div>
+
+                <!-- By Public Transport -->
+                <div class="bg-primary-fixed rounded-2xl p-8 border-2 border-primary">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mb-6">
+                        <span class="material-symbols-outlined text-2xl text-on-primary">directions_bus</span>
+                    </div>
+                    <h3 class="font-bold text-xl mb-4 text-primary">By Public Transport</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed mb-4">
+                        Multiple PMPML bus routes connect to HSR Layout. Convenient auto-rickshaw access available.
+                    </p>
+                    <p class="text-xs font-bold text-primary">
+                        🚌 Well-connected public transport hub
+                    </p>
+                </div>
+
+                <!-- By Cab -->
+                <div class="bg-primary-fixed rounded-2xl p-8 border-2 border-primary">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mb-6">
+                        <span class="material-symbols-outlined text-2xl text-on-primary">two_wheeler</span>
+                    </div>
+                    <h3 class="font-bold text-xl mb-4 text-primary">By Cab or Bike</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed mb-4">
+                        Easily accessible via Uber and Ola. Safe dedicated parking for motorcycles and scooters.
+                    </p>
+                    <p class="text-xs font-bold text-primary">
+                        🅿️ Secure parking facilities on-site
+                    </p>
+                </div>
+            </div>
+
+            <!-- GPS Badge -->
+            <div class="bg-gradient-to-r from-primary to-primary-container rounded-3xl p-8 text-center max-w-2xl mx-auto">
+                <p class="text-on-primary text-sm uppercase tracking-widest font-bold mb-2">GPS Coordinates</p>
+                <p class="text-on-primary font-mono text-2xl mb-4 font-bold">
+                    18.635218° N, 73.7415479° E
+                </p>
+                <button onclick="navigator.clipboard.writeText('18.635218, 73.7415479'); alert('Coordinates copied!')" class="text-on-primary text-sm font-bold hover:underline">
+                    📋 Copy to use with any GPS app
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOOKING SECTION -->
+    <section class="py-24 bg-surface-container-low" id="booking">
+        <div class="max-w-5xl mx-auto px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Left - Images -->
+                <div class="space-y-4">
+                    <div class="rounded-2xl overflow-hidden shadow-lg h-72">
+                        <img alt="Vrukshvalli showroom with plants" class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&h=400&fit=crop"/>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="rounded-2xl overflow-hidden shadow-lg h-40">
+                            <img alt="Plant variety display" class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1511497584788-876760111969?w=300&h=200&fit=crop"/>
+                        </div>
+                        <div class="rounded-2xl overflow-hidden shadow-lg h-40">
+                            <img alt="Expert consultation" class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1576086213369-97a306d36557?w=300&h=200&fit=crop"/>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right - Booking Form -->
+                <div>
+                    <h2 class="font-headline text-4xl text-primary mb-6">Schedule Your Visit</h2>
+                    <p class="text-on-surface-variant text-lg mb-8">
+                        Book a consultation with our experts. We'll create a personalized botanical solution for your space.
+                    </p>
+
+                    <form class="space-y-6" id="visitForm">
+                        <div>
+                            <label class="block text-sm font-bold text-primary mb-2">Full Name</label>
+                            <input type="text" name="name" class="w-full border-2 border-outline-variant rounded-lg px-4 py-3 focus:border-primary focus:outline-none transition" required/>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-bold text-primary mb-2">Phone Number</label>
+                            <input type="tel" name="phone" class="w-full border-2 border-outline-variant rounded-lg px-4 py-3 focus:border-primary focus:outline-none transition" required/>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-bold text-primary mb-2">Preferred Date</label>
+                            <input type="date" name="date" class="w-full border-2 border-outline-variant rounded-lg px-4 py-3 focus:border-primary focus:outline-none transition" min="" required/>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-bold text-primary mb-2">Interested In</label>
+                            <select name="interest" class="w-full border-2 border-outline-variant rounded-lg px-4 py-3 focus:border-primary focus:outline-none transition" required>
+                                <option value="">Select an option</option>
+                                <option value="indoor">Indoor Plants</option>
+                                <option value="outdoor">Outdoor Landscaping</option>
+                                <option value="vertical">Vertical Gardens</option>
+                                <option value="consultation">Expert Consultation</option>
+                                <option value="all">Everything</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="w-full bg-primary text-on-primary py-4 rounded-xl font-bold hover:shadow-lg transition text-lg">
+                            Schedule Visit
+                        </button>
+                    </form>
+
+                    <p class="text-center text-on-surface-variant text-sm mt-4">
+                        ✓ Confirmation within 2 hours
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="py-24 px-8 bg-primary">
+        <div class="max-w-5xl mx-auto text-center">
+            <h2 class="font-headline text-4xl md:text-5xl text-on-primary mb-8">
+                Ready to Transform Your Space?
+            </h2>
+            <p class="text-on-primary-container text-xl mb-12 max-w-2xl mx-auto">
+                Visit our showroom today and discover the perfect botanical solution with expert guidance.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                <a href="https://www.google.com/maps/dir//18.635218,73.7415479" target="_blank" class="bg-on-primary text-primary px-10 py-5 rounded-2xl font-bold hover:scale-105 transition-transform inline-flex items-center justify-center gap-2 text-lg">
+                    <span class="material-symbols-outlined">navigation</span> Get Directions
+                </a>
+                <a href="tel:+919156649867" class="bg-primary-fixed text-primary px-10 py-5 rounded-2xl font-bold hover:scale-105 transition-transform inline-flex items-center justify-center gap-2 text-lg">
+                    <span class="material-symbols-outlined">call</span> Call Us Now
+                </a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-surface-container-low py-16">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 max-w-7xl mx-auto">
+        <div class="space-y-6">
+            <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary">park</span>
+                <h4 class="font-serif text-xl text-primary">Vrukshvalli</h4>
+            </div>
+            <p class="text-sm text-primary/70 leading-relaxed">Visit our showroom at HSR Layout to explore our premium plant collection and expert services.</p>
+        </div>
+        <div>
+            <h5 class="font-bold text-primary mb-6 uppercase text-sm">Navigation</h5>
+            <ul class="space-y-3 text-sm text-primary/60">
+                <li><a href="index.html" class="hover:text-primary transition">Home</a></li>
+                <li><a href="gallery.html" class="hover:text-primary transition">Gallery</a></li>
+                <li><a href="sustainability.html" class="hover:text-primary transition">Sustainability</a></li>
+                <li><a href="location.html" class="hover:text-primary transition">Visit Us</a></li>
+            </ul>
+        </div>
+        <div>
+            <h5 class="font-bold text-primary mb-6 uppercase text-sm">Hours</h5>
+            <ul class="space-y-3 text-sm text-primary/60">
+                <li><strong>Mon-Sat:</strong> 10AM - 6PM</li>
+                <li><strong>Sunday:</strong> 11AM - 5PM</li>
+                <li class="text-primary font-bold">📍 HSR Layout</li>
+            </ul>
+        </div>
+        <div>
+            <h5 class="font-bold text-primary mb-6 uppercase text-sm">Contact</h5>
+            <ul class="space-y-3 text-sm text-primary/60">
+                <li><a href="tel:+919156649867" class="hover:text-primary transition font-bold">+91 91566 49867</a></li>
+                <li><a href="mailto:contact@vrukshvalli.com" class="hover:text-primary transition">contact@vrukshvalli.com</a></li>
+                <li><a href="https://www.google.com/maps/place/Vrukshvalli+The+Plants+Mall/@18.635218,73.7415479" target="_blank" class="hover:text-primary transition">Get Directions</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-12 mt-12 pt-8 border-t border-outline-variant/20 text-center">
+        <p class="text-xs text-primary/50">© 2024 Vrukshvalli The Plants Mall. All rights reserved.</p>
+    </div>
+</footer>
+
+<!-- Scripts -->
+<script>
+    // Set minimum date to today
+    const dateInput = document.querySelector('input[type="date"]');
+    const today = new Date().toISOString().split('T')[0];
+    dateInput.setAttribute('min', today);
+
+    // Form submission
+    document.getElementById('visitForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const name = this.querySelector('input[name="name"]').value;
+        alert(`Thank you ${name}! Your visit has been scheduled. We'll confirm within 2 hours.`);
+        this.reset();
+    });
+
+    // Navigation
+    document.querySelectorAll('button').forEach(btn => {
+        if (btn.textContent.includes('Book')) {
+            btn.addEventListener('click', () => {
+                document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+            });
+        }
+    });
+</script>
+
+</body>
+</html>
